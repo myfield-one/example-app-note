@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Upgrade to MyField SDK 0.9.3.
+
 ## 0.1.2
 
 - Upgrade to MyField SDK 0.9.2.
